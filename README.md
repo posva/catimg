@@ -34,6 +34,12 @@ Fedora 25 and later
 dnf -y install catimg
 ```
 
+openSUSE Linux
+
+```sh
+zypper install catimg
+```
+
 ## Building
 
 ```sh
